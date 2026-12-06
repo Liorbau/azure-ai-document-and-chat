@@ -1,0 +1,21 @@
+{
+  "lastName": "Israeli",
+  "firstName": "Israel",
+  "idNumber": "123456789",
+  "gender": "",
+  "dateOfBirth": {"day": "", "month": "", "year": ""},
+  "address": {"street": "Dizengof", "houseNumber": "", "entrance": "", "apartment": "", "city": "Tel Aviv", "postalCode": "", "poBox": ""},
+  "landlinePhone": "",
+  "mobilePhone": "",
+  "jobType": "Software Egineering",
+  "dateOfInjury": {"day": "05", "month": "11", "year": "2026"},
+  "timeOfInjury": "",
+  "accidentLocation": "",
+  "accidentAddress": "",
+  "accidentDescription": "I broke my finger while typing aggressively",
+  "injuredBodyPart": "Pointing Finger",
+  "signature": "",
+  "formFillingDate": {"day": "05", "month": "12", "year": "2026"},
+  "formReceiptDateAtClinic": {"day": "01", "month": "12", "year": "2026"},
+  "medicalInstitutionFields": {"healthFundMember": "", "natureOfAccident": "", "medicalDiagnoses": ""}
+}
