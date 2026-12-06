@@ -1,0 +1,30 @@
+[project]
+name = "azure-ai-document-and-chat"
+version = "0.1.0"
+description = "Form field extraction (Part 1) and a medical services chatbot (Part 2) on Azure AI."
+requires-python = ">=3.12"
+dependencies = [
+    "azure-ai-documentintelligence>=1.0.2",
+    "fastapi>=0.165.2",
+    "httpx>=0.29.0",
+    "openai>=3.63.0",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "pydantic-settings>=2.16.4",
+    "pypdfium2>=5.15.2",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.55.0",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "--import-mode=importlib"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
